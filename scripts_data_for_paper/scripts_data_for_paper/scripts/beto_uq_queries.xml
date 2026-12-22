@@ -1,0 +1,135 @@
+<?xml  version="1.0" encoding="UTF-8"?>
+<queries>
+
+<aQuery>
+	<region name="USA" />
+			<supplyDemandQuery title="biofuel production by sector">
+				<axis1 name="technology">technology[@name]</axis1>
+				<axis2 name="Year">physical-output[@vintage]</axis2>
+				<xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and contains(@name, 'biodiesel') or contains(@name, 'renewable diesel') or contains(@name, 'HEFA') or contains(@name, 'ETJ') or contains(@name, 'ethanol') or contains(@name, 'FT') or name='refining' or name='gas processing' and not(contains(@name, 'regional')) and not(contains(@name, 'traded')) and not(contains(@name, 'joint'))]/*[@type='subsector' and not(contains(@name, 'oil')) and not(contains(@name, 'coal')) and not(contains(@name, 'gas'))]/*[@type='technology']/*[@type='output']/physical-output/node()</xPath>
+				<comments/>
+			</supplyDemandQuery>
+</aQuery> 
+
+<aQuery>
+	<region name="USA" />
+	<supplyDemandQuery title="ethanol production by technology">
+		<axis1 name="technology">technology[@name]</axis1>
+		<axis2 name="Year">physical-output[@vintage]</axis2>
+		<xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and @name='corn ethanol' or @name='sugar cane ethanol' or @name='cellulosic ethanol']/*[@type='subsector']/*[@type='technology']/*[@type='output']/physical-output/node()</xPath>
+		<comments/>
+	</supplyDemandQuery>
+</aQuery>
+	
+<aQuery>
+	<region name="USA"/>
+	<supplyDemandQuery title="refined liquids production by tech">
+		<axis1 name="technology">technology</axis1>
+		<axis2 name="Year">physical-output[@vintage]</axis2>
+		<xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and contains(@name,'refining')]/*[@type='subsector']/
+		*[@type='technology']/output-primary[@type='output']/physical-output/node()</xPath>
+		<comments/>
+	</supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+	<region name="USA" />
+		<supplyDemandQuery title="total refined liquids consumption by technology">
+			<axis1 name="sector">sector</axis1>
+			<axis2 name="Year">demand-physical[@vintage]</axis2>
+			<xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and @name='refined liquids enduse' or @name='refined liquids industrial' or @name='aviation fuels' or @name='refined liquids gasoline pool']/*[@type='subsector']/*[@type='technology']/*[@type='output']/physical-output/node()</xPath>
+			<comments/>
+		</supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+	<region name="USA"/>
+	<supplyDemandQuery title="refined liquids production costs by tech">
+		<axis1 name="technology">technology</axis1>
+		<axis2 name="Year">cost</axis2>
+		<xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='refining' or @name='corn ethanol' or @name='sugar cane ethanol' or @name='cellulosic ethanol' or @name='soybean biodiesel' or @name='palmfruit biodiesel' or @name='oilcrop biodiesel' or @name='rapeseed biodiesel')]/*[@type='subsector']/*[@type='technology']/cost/text()</xPath>
+		<comments/>
+	</supplyDemandQuery>
+</aQuery>
+	
+<aQuery>
+	<region name="USA"/>
+		<supplyDemandQuery title="gasoline pool composition">
+			<axis1 name="input">input</axis1>
+			<axis2 name="Year">demand-physical[@vintage]</axis2>
+			<xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='refined liquids gasoline pool')]//
+			*[@type='input' and not(@name='trn_freight')]/demand-physical/node()</xPath>
+			<comments/>
+		</supplyDemandQuery>
+</aQuery>	
+
+<aQuery>
+	<region name="USA" />
+		<supplyDemandQuery title="transport final energy by fuel">
+		<axis1 name="input">input</axis1>
+		<axis2 name="Year">demand-physical[@vintage]</axis2>
+		<xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' (:collapse:) and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]//
+		*[@type='input' and not (@name='renewable')]/demand-physical[@unit='EJ']/node()</xPath>
+		<comments/>
+		</supplyDemandQuery>
+</aQuery>		
+
+<aQuery>
+	<region name = "USA" />
+	<supplyDemandQuery title="biofuel prices">
+		<axis1 name="fuel">sector</axis1>
+		<axis2 name="Year">cost</axis2>
+		<xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type = 'sector' and (@name='regional oil' 
+		or @name='regional natural gas'
+		or @name='regional coal' 
+		or @name='regional biomass' 
+		or @name='nuclearFuelGenIII'
+		or @name='FT biofuel'
+		or @name='FT biofuel RD'
+		or @name='FT biojet'
+		or @name='corn ETJ jet fuel'
+		or @name='corn ETJ joint'
+		or @name='corn ethanol'
+		or @name='corn ethanol renewable diesel'
+		or @name='soybean renewable diesel'
+		or @name='soybean renewable diesel jet fuel'
+		or @name='soybean renewable diesel joint')]/
+		cost/text()</xPath>
+		<comments/>
+	</supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+	<region name = "USA" />
+	<supplyDemandQuery title="refined liquids enduse prices by technology">
+		<axis1 name="fuel">technology</axis1>
+		<axis2 name="Year">cost</axis2>
+		<xPath buildList="true" dataName="price" group="false" sumAll="false">*[@type='sector' and (@name='refined liquids enduse')]/ *[@type='subsector']/*[@type='technology']/cost/text()</xPath>
+		<comments/>
+	</supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+	<region name="USA" />
+	<supplyDemandQuery title="refined liquids gasoline pool prices by technology">
+		<axis1 name="fuel">technology</axis1>
+		<axis2 name="Year">cost</axis2>
+		<xPath buildList="true" dataName="price" group="false" sumAll="false">*[@type='sector' and (@name='refined liquids gasoline pool')]/ *[@type='subsector']/*[@type='technology']/cost/text()</xPath>
+		<comments/>
+	</supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+	<region name="USA" />
+	<supplyDemandQuery title="outputs by tech">
+		<axis1 name="technology">technology[@name]</axis1>
+		<axis2 name="Year">physical-output[@vintage]</axis2>
+		<xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector']/*[@type='subsector']/*[@type='technology']/*[@type='output']/physical-output/node()</xPath>
+		<comments/>
+	</supplyDemandQuery>
+</aQuery>
+
+</queries>
+
+
+
