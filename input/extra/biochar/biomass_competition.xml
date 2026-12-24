@@ -5,7 +5,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -28,7 +28,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -51,7 +51,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -74,7 +74,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -97,7 +97,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -120,7 +120,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -143,7 +143,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -165,7 +165,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -188,7 +188,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -211,7 +211,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -234,7 +234,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -257,7 +257,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -280,7 +280,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -303,7 +303,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -326,7 +326,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -349,7 +349,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -372,7 +372,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -395,7 +395,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -418,7 +418,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -441,7 +441,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -464,7 +464,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -487,7 +487,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -510,7 +510,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -533,7 +533,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -556,7 +556,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -579,7 +579,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -602,7 +602,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -625,7 +625,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -648,7 +648,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -671,7 +671,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -694,7 +694,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
@@ -717,7 +717,7 @@
                 <absolute-cost-logit>
                     <logit-exponent fillout="1" year="1975">-6</logit-exponent>
                 </absolute-cost-logit>
-                <output-unit>Mt</output-unit>
+                <output-unit>EJ</output-unit>
                 <input-unit>EJ</input-unit>
                 <price-unit>1975$/kg</price-unit>
                 <subsector name="biomass_agg">
