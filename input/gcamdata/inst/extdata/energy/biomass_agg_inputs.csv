@@ -1,0 +1,103 @@
+# File: biomass_agg_inputs.csv
+# Title: Default (from GCAM guess) calibration of biomass from specified commodities to aggregate mixed commodity (biomass_agg)
+# Units: EJ
+# Comments: These quantities will be balanced so that their output equals the output of biomass_agg to total biomass in each region
+# Source: NA
+# Column types: cccccnnnn
+# ----------
+region,subsector,technology,input,sector,1990,2005,2010,2015
+Africa_Eastern,biomass_agg,biomass,biomass,biomass_agg,0.0165489,0.0236461,0.028685,0.0330183
+Africa_Eastern,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.312016,0.468601,0.517349,0.59482
+Africa_Eastern,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.312016,0.468601,0.517349,0.59482
+Africa_Northern,biomass_agg,biomass,biomass,biomass_agg,0.033874,0.0505605,0.0646317,0.0699205
+Africa_Northern,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0220536,0.037145,0.0560216,0.0644902
+Africa_Northern,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0220536,0.037145,0.0560216,0.0644902
+Africa_Southern,biomass_agg,biomass,biomass,biomass_agg,0.0161751,0.0232826,0.0297154,0.0345572
+Africa_Southern,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.179628,0.237996,0.301073,0.335069
+Africa_Southern,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.179628,0.237996,0.301073,0.335069
+Africa_Western,biomass_agg,biomass,biomass,biomass_agg,0.0461724,0.064156,0.0763199,0.0878804
+Africa_Western,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.30803,0.618941,0.803837,1.09146
+Africa_Western,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.30803,0.618941,0.803837,1.09146
+Argentina,biomass_agg,biomass,biomass,biomass_agg,0.0115897,0.0159196,0.0182939,0.0191106
+Argentina,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0409737,0.0559612,0.0601555,0.0645354
+Argentina,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0409737,0.0559612,0.0601555,0.0645354
+Australia_NZ,biomass_agg,biomass,biomass,biomass_agg,0.0325017,0.0432935,0.0466329,0.0505335
+Australia_NZ,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0918481,0.125743,0.122399,0.129715
+Australia_NZ,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0918481,0.125743,0.122399,0.129715
+Brazil,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.685419,0.969811,1.21339,1.25972
+Brazil,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.685419,0.969811,1.21339,1.25972
+Canada,biomass_agg,biomass,biomass,biomass_agg,0.0238625,0.030329,0.0313473,0.0334541
+Canada,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.210981,0.278743,0.241814,0.246701
+Canada,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.210981,0.278743,0.241814,0.246701
+Central America and Caribbean,biomass_agg,biomass,biomass,biomass_agg,0.0131438,0.0171362,0.0192971,0.0214492
+Central America and Caribbean,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.155226,0.114476,0.139054,0.14788
+Central America and Caribbean,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.155226,0.114476,0.139054,0.14788
+Central Asia,biomass_agg,biomass,biomass,biomass_agg,0.0285593,0.0312292,0.0387045,0.0456655
+Central Asia,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0180475,0.0207397,0.0253321,0.0301912
+Central Asia,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0180475,0.0207397,0.0253321,0.0301912
+China,biomass_agg,biomass,biomass,biomass_agg,0.0826989,0.227918,0.440604,0.593748
+China,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0381507,0.118527,0.307649,0.457014
+China,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0381507,0.118527,0.307649,0.457014
+Colombia,biomass_agg,biomass,biomass,biomass_agg,0.0133512,0.0170003,0.0192768,0.0217966
+Colombia,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0351806,0.034165,0.0368573,0.0384625
+Colombia,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0351806,0.034165,0.0368573,0.0384625
+EU-12,biomass_agg,biomass,biomass,biomass_agg,0.0779158,0.104183,0.114668,0.123408
+EU-12,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0952553,0.26278,0.364277,0.434855
+EU-12,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0952553,0.26278,0.364277,0.434855
+EU-15,biomass_agg,biomass,biomass,biomass_agg,0.288673,0.352446,0.361637,0.372778
+EU-15,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.651574,1.21532,1.73023,2.04538
+EU-15,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.651574,1.21532,1.73023,2.04538
+Europe_Eastern,biomass_agg,biomass,biomass,biomass_agg,0.0196927,0.0187199,0.0206448,0.0200614
+Europe_Eastern,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0201064,0.0412341,0.0821897,0.0956675
+Europe_Eastern,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0201064,0.0412341,0.0821897,0.0956675
+Europe_Non_EU,biomass_agg,biomass,biomass,biomass_agg,0.0319713,0.0418785,0.04563,0.0539367
+Europe_Non_EU,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.188017,0.162704,0.156463,0.137139
+Europe_Non_EU,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.188017,0.162704,0.156463,0.137139
+European Free Trade Association,biomass_agg,biomass,biomass,biomass_agg,0.0189756,0.0229681,0.0242419,0.0253507
+European Free Trade Association,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0388332,0.0543748,0.0648399,0.0613955
+European Free Trade Association,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0388332,0.0543748,0.0648399,0.0613955
+India,biomass_agg,biomass,biomass,biomass_agg,0.058388,0.0972294,0.122954,0.149199
+India,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.638013,0.830304,1.00781,1.17046
+India,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.638013,0.830304,1.00781,1.17046
+Indonesia,biomass_agg,biomass,biomass,biomass_agg,0.0401034,0.0565892,0.0660444,0.0767987
+Indonesia,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.181213,0.139385,0.140021,0.149626
+Indonesia,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.181213,0.139385,0.140021,0.149626
+Japan,biomass_agg,biomass,biomass,biomass_agg,0.0767753,0.107659,0.120072,0.12627
+Japan,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0526847,0.103074,0.155801,0.179359
+Japan,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0526847,0.103074,0.155801,0.179359
+Mexico,biomass_agg,biomass,biomass,biomass_agg,0.0321065,0.0450218,0.0433468,0.0509051
+Mexico,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0314264,0.0402319,0.0340521,0.0450009
+Mexico,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0314264,0.0402319,0.0340521,0.0450009
+Middle East,biomass_agg,biomass,biomass,biomass_agg,0.0301952,0.0456328,0.0524953,0.0567677
+Middle East,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0149482,0.0235472,0.0274474,0.0294085
+Middle East,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0149482,0.0235472,0.0274474,0.0294085
+Pakistan,biomass_agg,biomass,biomass,biomass_agg,0.00768217,0.011128,0.0122833,0.0137896
+Pakistan,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0499343,0.0737403,0.0830743,0.0975044
+Pakistan,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0499343,0.0737403,0.0830743,0.0975044
+Russia,biomass_agg,biomass,biomass,biomass_agg,0.173718,0.147999,0.162319,0.175384
+Russia,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.194479,0.131185,0.141369,0.160806
+Russia,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.194479,0.131185,0.141369,0.160806
+South Africa,biomass_agg,biomass,biomass,biomass_agg,0.0273407,0.032641,0.0351334,0.0370924
+South Africa,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.080906,0.0557171,0.0539091,0.0538045
+South Africa,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.080906,0.0557171,0.0539091,0.0538045
+South America_Northern,biomass_agg,biomass,biomass,biomass_agg,0.0064244,0.00810543,0.00896215,0.00915369
+South America_Northern,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0068303,0.00957182,0.0103541,0.0110597
+South America_Northern,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0068303,0.00957182,0.0103541,0.0110597
+South America_Southern,biomass_agg,biomass,biomass,biomass_agg,0.0207642,0.0299431,0.0344577,0.039292
+South America_Southern,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0666113,0.0834766,0.103859,0.194354
+South America_Southern,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0666113,0.0834766,0.103859,0.194354
+South Asia,biomass_agg,biomass,biomass,biomass_agg,0.00883425,0.0134373,0.0160781,0.0191407
+South Asia,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0235138,0.0477228,0.0525907,0.0671299
+South Asia,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0235138,0.0477228,0.0525907,0.0671299
+South Korea,biomass_agg,biomass,biomass,biomass_agg,0.023766,0.0429428,0.0527414,0.062745
+South Korea,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.0190405,0.037937,0.0562842,0.0916969
+South Korea,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.0190405,0.037937,0.0562842,0.0916969
+Southeast Asia,biomass_agg,biomass,biomass,biomass_agg,0.0506999,0.0797262,0.0922844,0.105646
+Southeast Asia,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.434163,0.493173,0.586224,0.777509
+Southeast Asia,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.434163,0.493173,0.586224,0.777509
+Taiwan,biomass_agg,biomass,biomass,biomass_agg,0.00103864,0.0206726,0.0233318,0.0297391
+Taiwan,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.000212664,0.0123943,0.0139599,0.020887
+Taiwan,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.000212664,0.0123943,0.0139599,0.020887
+USA,biomass_agg,biomass,biomass,biomass_agg,0.482962,0.622681,0.630661,0.668012
+USA,biomass_agg,biomassHerbaceous,biomassHerbaceous,biomass_agg,0.996484,1.07435,1.01968,1.04289
+USA,biomass_agg,biomassWoody,biomassWoody,biomass_agg,0.996484,1.07435,1.01968,1.04289
