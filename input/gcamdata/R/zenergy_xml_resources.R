@@ -80,6 +80,13 @@ module_energy_resources_xml <- function(command, ...) {
     L210.ResTechCost <- get_data(all_data, "L210.ResTechCost")
     L210.ResTechCoef <- get_data(all_data, "L210.ResTechCoef")
 
+    # GPK 12/29/26 - assign resources for biomassHerbaceous and biomassWoody
+    secondary_bio_resources <- filter(L210.RenewRsrc, renewresource == "biomass") %>%
+      select(-renewresource) %>%
+      repeat_add_columns(tibble(renewresource = c("biomassHerbaceous", "biomassWoody")))
+
+    L210.RenewRsrc <- bind_rows(L210.RenewRsrc, secondary_bio_resources)
+
     # ===================================================
 
     # Produce outputs
