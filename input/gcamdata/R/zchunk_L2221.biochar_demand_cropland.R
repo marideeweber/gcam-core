@@ -1109,14 +1109,14 @@ module_energy_L2221.biochar_demand_cropland <- function(command, ...) {
       add_units("Unitless") %>%
       add_comments("Interpolation for biochar service subsector to demand biochar") %>%
       add_legacy_name("L2221.SubsectorInterp_Biochar_services") %>%
-      add_precursors("energy/A221.interp_biochar_services") ->
+      add_precursors("energy/A221.subsector_interp_biochar_services") ->
       L2221.SubsectorInterp_Biochar_services
 
     L2221.SubsectorShareweight_Biochar_services %>%
       add_units("Unitless") %>%
       add_comments("Shareweights for biochar service subsector to demand biochar") %>%
       add_legacy_name("L2221.SubsectorInterp_Biochar_services") %>%
-      add_precursors("energy/A221.interp_biochar_services") ->
+      add_precursors("energy/A221.subsector_interp_biochar_services") ->
       L2221.SubsectorShareweight_Biochar_services
 
     #8. biochar_ag_water_input_IRR_MGMT.xml
