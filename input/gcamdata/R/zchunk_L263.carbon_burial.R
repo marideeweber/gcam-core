@@ -35,16 +35,13 @@
 module_energy_L263.carbon_burial <- function(command, ...) {
   if(command == driver.DECLARE_INPUTS) {
     return(c(FILE = "common/GCAM_region_names",
-             FILE = "energy/A63.rsrc_info",
-             FILE = "energy/A63.sector",
              FILE = "energy/A63.subsector_logit",
              FILE = "energy/A63.subsector_shrwt",
              FILE = "energy/A63.globaltech_coef",
              FILE = "energy/A63.globaltech_cost",
              FILE = "energy/A63.globaltech_shrwt",
              FILE = "energy/A63.nonenergy_Cseq",
-             FILE = "energy/A63.subsector_interp",
-             FILE = "energy/A63.globaltech_retirement"))
+             FILE = "energy/A63.subsector_interp"))
   } else if(command == driver.DECLARE_OUTPUTS) {
     return(c("L263.SubsectorLogit_C",
              "L263.SubsectorShrwtFllt_C",

@@ -44,7 +44,6 @@ module_energy_L2221.biochar_demand_cropland <- function(command, ...) {
       # PART 2: biochar_ag_For_Past_bio_base_IRR_MGMT.xml
       "L2012.AgProduction_ag_irr_mgmt",
       "L2012.AgHAtoCL_irr_mgmt",
-      "L2012.AgYield_bio_ref",
       # PART 3: biochar_ag_cost_IRR_MGMT.xml
       "L2052.AgCost_ag_irr_mgmt",
       # PART 4: ag_prodchange_ref_IRR_MGMT.xml
@@ -61,8 +60,6 @@ module_energy_L2221.biochar_demand_cropland <- function(command, ...) {
       # PART 7: biochar_ag_demand.xml
       FILE = "energy/A221.A_PrimaryFuelCCoef",
       FILE = "common/GCAM_region_names",
-      FILE = "aglu/A221.bio_tech_prod",
-      FILE = "aglu/A221.bio_tech_land_alloc",
       FILE = "energy/A221.sector_biochar_services",
       FILE = "energy/A221.shrwt_biochar_services",
       FILE = "energy/A221.subsector_interp_biochar_services",
@@ -133,7 +130,6 @@ module_energy_L2221.biochar_demand_cropland <- function(command, ...) {
     #PART 2: biochar_ag_For_Past_bio_base_IRR_MGMT.xml
     L2012.AgProduction_ag_irr_mgmt <- get_data(all_data, "L2012.AgProduction_ag_irr_mgmt")
     L2012.AgHAtoCL_irr_mgmt <- get_data(all_data, "L2012.AgHAtoCL_irr_mgmt")
-    L2012.AgYield_bio_ref <- get_data(all_data, "L2012.AgYield_bio_ref")
 
     #PART 3: biochar_ag_cost_IRR_MGMT.xml
     L2052.AgCost_ag_irr_mgmt <- get_data(all_data, "L2052.AgCost_ag_irr_mgmt")
@@ -157,8 +153,6 @@ module_energy_L2221.biochar_demand_cropland <- function(command, ...) {
     A221.A_PrimaryFuelCCoef <- get_data(all_data, "energy/A221.A_PrimaryFuelCCoef")
     GCAM_region_names <- get_data(all_data, "common/GCAM_region_names")
     #Update these files
-    A221.bio_tech_prod <- get_data(all_data, "aglu/A221.bio_tech_prod")
-    A221.bio_tech_land_alloc <- get_data(all_data, "aglu/A221.bio_tech_land_alloc")
     A221.sector_biochar_services <- get_data(all_data, "energy/A221.sector_biochar_services")
     A221.shrwt_biochar_services <- get_data(all_data, "energy/A221.shrwt_biochar_services")
     A221.subsector_interp_biochar_services <- get_data(all_data, "energy/A221.subsector_interp_biochar_services")
@@ -959,7 +953,7 @@ module_energy_L2221.biochar_demand_cropland <- function(command, ...) {
       add_units("various") %>%
       add_comments("Written to all high tech regions with exact info from L2252.LN5_MgdCarbon_crop") %>%
       add_legacy_name("L2221.LN5_MgdCarbon_crop_biochar") %>%
-      add_precursors("L2252.LN5_MgdCarbon_crop") ->
+      add_precursors("L2252.LN5_MgdCarbon_crop", "aglu/A221.biochar_soc") ->
       L2221.LN5_MgdCarbon_crop_biochar
 
     L2221.LN5_LeafGhostShare %>%
@@ -1013,6 +1007,7 @@ module_energy_L2221.biochar_demand_cropland <- function(command, ...) {
       add_precursors("L2052.AgProdChange_ag_irr_ref",
                      "common/GCAM_region_names_climate_zone",
                      "aglu/A221.biochar_yield_increase",
+                     "aglu/A221.biochar_yield_ratio",
                      "aglu/A221.biochar_land_alloc") ->
       L2221.AgProdChange_ag_irr_ref
 
